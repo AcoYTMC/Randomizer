@@ -1,0 +1,27 @@
+{
+    "schemaVersion": 1,
+    "id": "randomizer",
+    "version": "${version}",
+    "name": "Randomizer",
+    "description": "Allows you to randomize the durability of a weapon",
+    "authors": [
+        "AcoYT"
+    ],
+    "license": "ARR",
+    "icon": "assets/randomizer/icon.png",
+    "environment": "server",
+    "entrypoints": {
+        "main": [
+            "net.acoyt.randomizer.impl.Randomizer"
+        ]
+    },
+    "mixins": [
+        "randomizer.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.15.11",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}

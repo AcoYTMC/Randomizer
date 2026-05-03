@@ -1,0 +1,9 @@
+{
+    "required": true,
+    "package": "net.acoyt.randomizer.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "server": [],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
